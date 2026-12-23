@@ -1,0 +1,42 @@
+{
+  "id": "author-lab",
+  "name": "Author Lab",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "description": "面向长篇小说与剧本创作者的本地编辑轨迹记录、历史版本比对与偏好数据整理插件（不包含模型训练）。",
+  "author": "Inkwell Author Lab",
+  "entry": {
+    "worker": "worker.mjs",
+    "ui": "ui/index.html"
+  },
+  "permissions": [
+    "documents.read",
+    "revisions.read",
+    "suggestions.read",
+    "editing.subscribe",
+    "plugin.storage"
+  ],
+  "ui": {
+    "panelTitle": "作者实验室 · Author Lab",
+    "navLabel": "作者实验室",
+    "suggestionFeedback": {
+      "enabled": true,
+      "buttonLabel": "建议反馈",
+      "allowNote": true,
+      "tags": [
+        "文风不符",
+        "过度解释",
+        "破坏节奏",
+        "人物失真",
+        "视角错误",
+        "设定冲突",
+        "修改过多",
+        "修改不足",
+        "缺乏文学表现力",
+        "不够大胆",
+        "原文更好",
+        "其他"
+      ]
+    }
+  }
+}
